@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-labelledby="t">
+<title id="t">DORM MARKET — REALTIME &amp; TEAMWORK</title>
+<rect width="440" height="220" rx="18" fill="#173e3c"/>
+<circle cx="414" cy="20" r="108" fill="#81dfca" opacity=".07"/>
+<circle cx="414" cy="20" r="74" fill="none" stroke="#81dfca" stroke-opacity=".18"/>
+<rect x="25" y="28" width="41" height="27" rx="9" fill="#81dfca" fill-opacity=".16"/>
+<text x="45.5" y="47" font-family="Consolas,monospace" text-anchor="middle" font-size="16" font-weight="700" fill="#81dfca">02</text>
+<text x="26" y="88" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#81dfca">REALTIME &amp; TEAMWORK</text>
+<text x="23" y="135" font-family="Segoe UI,Arial,sans-serif" font-size="37" font-weight="750" letter-spacing="-.8" fill="#f6f7fc">DORM MARKET</text>
+<path d="M26 156H90" stroke="#81dfca" stroke-width="3" stroke-linecap="round"/>
+<text x="26" y="189" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#c6d0dd">Chat · Notify · Collaborate</text>
+<path d="M383 179H405M397 171L405 179L397 187" stroke="#81dfca" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

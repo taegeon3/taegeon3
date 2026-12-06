@@ -1,25 +1,29 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Taegeon Kim — Backend Developer · Java, Spring Boot, Data and Infrastructure" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Taegeon — Backend Developer" />
 </p>
 
-# 김태건 · Backend Developer
+<p align="center">
+  <b>서비스의 기능부터 데이터 흐름과 배포까지 연결하는 백엔드 개발자 김태건입니다.</b><br><br>
+  실제 서비스 운영 · 실시간 채팅 · 채용 데이터 수집과 API 연계 경험을 쌓았습니다.
+</p>
 
-**서비스의 기능부터 데이터 흐름과 배포까지 연결하는 백엔드 개발자입니다.**
+<p align="center"><img alt="Java" src="https://img.shields.io/badge/Java-B07219?style=flat-square" height="25" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" height="25" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-596A88?style=flat-square" height="25" /> <img alt="AWS" src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" height="25" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" height="25" /></p>
+<p align="center"><a href="https://idyidy.tistory.com/"><img alt="Tech Blog" src="https://img.shields.io/badge/Tech%20Blog-6D5ACF?style=flat-square&amp;logo=tistory&amp;logoColor=white" height="25" /></a> &nbsp; <a href="mailto:kimtgun7193@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-278F88?style=flat-square&amp;logo=gmail&amp;logoColor=white" height="25" /></a></p>
 
-Java와 Spring Boot로 API와 DB를 설계·구현하고, AWS와 Docker 환경에 서비스를 배포한 경험이 있습니다.
-실제 축제 서비스 운영, 실시간 채팅, 채용 데이터 수집·적재 프로젝트를 수행했습니다.
+<br>
 
-[기술 블로그](https://idyidy.tistory.com/) · [이메일](mailto:kimtgun7193@gmail.com)
+## 🚀 Selected Projects
 
-## 대표 프로젝트
+조직에 흩어져 있는 대표 프로젝트입니다. **카드를 누르면 저장소로, PR을 누르면 제가 작성한 코드로 이동합니다.**
 
-조직에 있는 팀 프로젝트를 모았습니다. **프로젝트 이름을 누르면 코드로, 기여 PR을 누르면 제가 작성한 변경 내용으로 이동합니다.**
+| Project | My contribution & Links |
+| :---: | :--- |
+| [<img src="./assets/festino.svg" width="210" alt="Festino · 실제 서비스와 클라우드 배포" />](https://github.com/DEV-TINO/Festino) | **축제 정보·주문·예약 서비스**<br>백엔드 팀원 · v2 인프라 구축·배포 전담<br>API·DB 설계 / AWS·Docker / 운영 데이터 대응<br><br>[Main BE](https://github.com/DEV-TINO/Festino-Main-BE) · [Admin BE](https://github.com/DEV-TINO/Festino-Admin-BE)<br>↳ [공지 조회 PR](https://github.com/DEV-TINO/Festino-Main-BE/pull/22) · [테이블 저장 개선 PR](https://github.com/DEV-TINO/Festino-Admin-BE/pull/152) |
+| [<img src="./assets/dorm-market.svg" width="210" alt="기숙사 중고거래 · 실시간 채팅과 협업" />](https://github.com/tuk-groupbuy/Groupbuy-BE) | **기숙사 학생 대상 중고거래 앱**<br>팀장 · 백엔드 개발<br>WebSocket/STOMP 채팅 / 알림 / 이미지 업로드<br><br>[Backend](https://github.com/tuk-groupbuy/Groupbuy-BE) · [Frontend](https://github.com/tuk-groupbuy/Groupbuy-FE)<br>↳ [채팅 구현 PR](https://github.com/tuk-groupbuy/Groupbuy-BE/pull/9) · [조회 API PR](https://github.com/tuk-groupbuy/Groupbuy-BE/pull/12) |
+| [<img src="./assets/job-match.svg" width="210" alt="취업 공고 매칭 · 데이터 파이프라인과 AI 연계" />](https://github.com/tuk-joljak/BE) | **이력서 기반 취업 공고 매칭 · 졸업작품**<br>백엔드 개발 · 팀장 역할 승계<br>채용 데이터 수집·적재 / 기술 비교 / AI 피드백<br><br>[Backend](https://github.com/tuk-joljak/BE) · [Crawler](https://github.com/tuk-joljak/BE/tree/main/crawler) · [Frontend](https://github.com/tuk-joljak/FE)<br>↳ Python → Spring Boot API → DB |
 
-| 프로젝트 | 서비스와 담당 역할 | 코드 |
-| :--- | :--- | :--- |
-| **[Festino](https://github.com/DEV-TINO/Festino)**<br>축제 정보·주문·예약 | 백엔드 팀원 · 사용자 메인 기능/API·DB 설계<br>v2 AWS 인프라 구축·배포 전담 | [Main BE](https://github.com/DEV-TINO/Festino-Main-BE)<br>[Admin BE](https://github.com/DEV-TINO/Festino-Admin-BE) |
-| **[기숙사 중고거래](https://github.com/tuk-groupbuy/Groupbuy-BE)**<br>학생 대상 거래 앱 | 팀장 · 백엔드 개발<br>1:1 채팅·알림·이미지 업로드, 협업·QA | [Backend](https://github.com/tuk-groupbuy/Groupbuy-BE)<br>[Frontend](https://github.com/tuk-groupbuy/Groupbuy-FE) |
-| **[취업 공고 매칭](https://github.com/tuk-joljak/BE)**<br>졸업작품 | 백엔드 개발 · 팀장 역할 승계<br>채용 데이터 수집·적재, 이력서·공고 비교, AI 피드백 연계 | [Backend](https://github.com/tuk-joljak/BE)<br>[Crawler](https://github.com/tuk-joljak/BE/tree/main/crawler) · [Frontend](https://github.com/tuk-joljak/FE) |
+<details>
+<summary><b>🔎 프로젝트별 담당 기능과 기여 PR 자세히 보기</b></summary>
 
 ### 01. Festino — 실제 서비스 개발과 운영
 
@@ -54,26 +58,41 @@ Java와 Spring Boot로 API와 DB를 설계·구현하고, AWS와 Docker 환경�
 
 **코드 보기 →** [백엔드](https://github.com/tuk-joljak/BE) · [크롤링 코드와 실행 방법](https://github.com/tuk-joljak/BE/tree/main/crawler)
 
-## 사용 기술
+</details>
 
-| 영역 | 프로젝트에서 사용한 기술 |
-| :--- | :--- |
-| Backend | Java · Spring Boot · Spring Data JPA |
-| Database | MariaDB · MySQL |
-| Communication | REST API · WebSocket · STOMP |
-| Infrastructure | AWS EC2 · ALB · Route 53 · ACM · Docker |
-| Data & AI API | Python · Selenium · FastAPI · LangChain · LangGraph · ChromaDB |
+<br>
+
+## 🛠 Tech Stack
+
+프로젝트에서 직접 사용한 기술입니다.
+
+<b>Backend</b><br>
+<img alt="Java" src="https://img.shields.io/badge/Java-B07219?style=flat-square" height="25" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" height="25" /> <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring%20Data%20JPA-596A88?style=flat-square" height="25" /><br><br>
+<b>Database</b><br>
+<img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&amp;logo=mariadb&amp;logoColor=white" height="25" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" height="25" /><br><br>
+<b>Communication</b><br>
+<img alt="REST API" src="https://img.shields.io/badge/REST%20API-6554A4?style=flat-square" height="25" /> <img alt="WebSocket" src="https://img.shields.io/badge/WebSocket-278F88?style=flat-square" height="25" /> <img alt="STOMP" src="https://img.shields.io/badge/STOMP-328E79?style=flat-square" height="25" /><br><br>
+<b>Infrastructure</b><br>
+<img alt="AWS EC2" src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square" height="25" /> <img alt="ALB" src="https://img.shields.io/badge/ALB-8C4FFF?style=flat-square" height="25" /> <img alt="Route 53" src="https://img.shields.io/badge/Route%2053-8C4FFF?style=flat-square" height="25" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" height="25" /><br><br>
+<b>Data & AI</b><br>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" height="25" /> <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&amp;logo=selenium&amp;logoColor=white" height="25" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" height="25" /> <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" height="25" /><br><br>
 
 <details>
-<summary><b>추가 경험 · Cloud Compass</b></summary>
+<summary><b>🌱 추가 경험 · AI 검색과 API</b></summary>
 
-AWS 공식 기술 문서를 바탕으로 서비스를 탐색·추천하는 AI 프로젝트를 수행했습니다.
+AWS 공식 기술 문서 기반 서비스 탐색·추천 프로젝트 **Cloud Compass**를 수행했습니다.
 Python/FastAPI와 LangChain·LangGraph·ChromaDB를 사용해 RAG 검색과 AI API 개발을 경험했습니다.
-소스는 SSAFY 전용 GitLab에서 관리하여 공개 GitHub 링크는 제공하지 않습니다.
+소스는 SSAFY 전용 GitLab에서 관리합니다.
 
 </details>
 
-## About
+<br>
 
-한국공학대학교 컴퓨터공학부 소프트웨어전공 졸업 · 2026.02  
-API 구현과 함께 데이터가 저장되고 서비스로 전달되는 흐름을 이해하며, 실제 운영에서 발생하는 문제를 설명할 수 있는 개발자로 성장하고 있습니다.
+## 👋 A Little About Me
+
+- 🎓 한국공학대학교 컴퓨터공학부 소프트웨어전공 졸업 · 2026.02
+- ☁️ API 구현부터 데이터 저장, 클라우드 배포와 운영까지 이어지는 흐름에 관심이 있습니다.
+- 📝 [기술 블로그](https://idyidy.tistory.com/)에 프로젝트 경험과 학습 내용을 기록합니다.
+- 📬 **Contact** · [kimtgun7193@gmail.com](mailto:kimtgun7193@gmail.com)
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting. Let's build something useful." />
