@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="title desc">
+<title id="title">Taegeon Kim — Backend Developer</title>
+<desc id="desc">Java and Spring Boot. Connecting services, data and infrastructure.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101f36"/><stop offset="1" stop-color="#122f3b"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#75d8d0" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1100" height="260" rx="20" fill="url(#bg)"/>
+<rect width="1100" height="260" rx="20" fill="url(#grid)"/>
+<rect x="44" y="46" width="4" height="168" rx="2" fill="#69e2c1"/>
+<text x="70" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#84e9cc">BACKEND DEVELOPER</text>
+<text x="68" y="128" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#f5f8fc">TAEGEON KIM</text>
+<text x="70" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#c3d3e4">Connecting services, data &amp; infrastructure.</text>
+<text x="70" y="205" font-family="Consolas,monospace" font-size="15" fill="#89b5c9">Java / Spring Boot / AWS / Docker</text>
+<g transform="translate(770 76)" font-family="Consolas,monospace" font-size="13" text-anchor="middle">
+<path d="M30 68H194" stroke="#69e2c1" stroke-width="2" stroke-opacity=".5"/>
+<rect width="62" height="62" rx="14" fill="#1b3b4d" stroke="#426073"/>
+<rect x="82" width="62" height="62" rx="14" fill="#1b3b4d" stroke="#69e2c1"/>
+<rect x="164" width="62" height="62" rx="14" fill="#1b3b4d" stroke="#426073"/>
+<text x="31" y="37" fill="#c6dce6">API</text><text x="113" y="37" fill="#84e9cc">DATA</text><text x="195" y="37" fill="#c6dce6">OPS</text>
+<text x="113" y="114" fill="#87a6b9" font-size="12">build · connect · operate</text>
+</g></svg>
