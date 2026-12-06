@@ -17,9 +17,9 @@ Java와 Spring Boot로 API와 DB를 설계·구현하고, AWS와 Docker 환경�
 
 | 프로젝트 | 서비스와 담당 역할 | 코드 |
 | :--- | :--- | :--- |
-| **Festino**<br>축제 정보·주문·예약 | 백엔드 팀원 · 사용자 메인 기능/API·DB 설계<br>v2 AWS 인프라 구축·배포 전담 | [Main BE](https://github.com/DEV-TINO/Festino-Main-BE)<br>[Admin BE](https://github.com/DEV-TINO/Festino-Admin-BE) |
-| **기숙사 중고거래**<br>학생 대상 거래 앱 | 팀장 · 백엔드 개발<br>1:1 채팅·알림·이미지 업로드, 협업·QA | [Backend](https://github.com/tuk-groupbuy/Groupbuy-BE)<br>[Frontend](https://github.com/tuk-groupbuy/Groupbuy-FE) |
-| **취업 공고 매칭**<br>졸업작품 | 백엔드 개발 · 팀장 역할 승계<br>채용 데이터 수집·적재, 이력서·공고 비교, AI 피드백 연계 | [Backend](https://github.com/tuk-joljak/BE)<br>[Crawler](https://github.com/tuk-joljak/BE/tree/main/crawler) · [Frontend](https://github.com/tuk-joljak/FE) |
+| **[Festino](https://github.com/DEV-TINO/Festino)**<br>축제 정보·주문·예약 | 백엔드 팀원 · 사용자 메인 기능/API·DB 설계<br>v2 AWS 인프라 구축·배포 전담 | [Main BE](https://github.com/DEV-TINO/Festino-Main-BE)<br>[Admin BE](https://github.com/DEV-TINO/Festino-Admin-BE) |
+| **[기숙사 중고거래](https://github.com/tuk-groupbuy/Groupbuy-BE)**<br>학생 대상 거래 앱 | 팀장 · 백엔드 개발<br>1:1 채팅·알림·이미지 업로드, 협업·QA | [Backend](https://github.com/tuk-groupbuy/Groupbuy-BE)<br>[Frontend](https://github.com/tuk-groupbuy/Groupbuy-FE) |
+| **[취업 공고 매칭](https://github.com/tuk-joljak/BE)**<br>졸업작품 | 백엔드 개발 · 팀장 역할 승계<br>채용 데이터 수집·적재, 이력서·공고 비교, AI 피드백 연계 | [Backend](https://github.com/tuk-joljak/BE)<br>[Crawler](https://github.com/tuk-joljak/BE/tree/main/crawler) · [Frontend](https://github.com/tuk-joljak/FE) |
 
 ### 01. Festino — 실제 서비스 개발과 운영
 
